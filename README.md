@@ -107,29 +107,6 @@ npm run dev
 
 Open [http://localhost:3000](http://localhost:3000) to view the application.
 
-## Project Structure
-
-```
-janvishva/
-├── app/                          # Next.js app directory
-│   ├── api/                      # API routes
-│   │   └── onboarding/          # User onboarding endpoints
-│   ├── dashboard/               # Dashboard pages
-│   ├── onboarding/              # Onboarding flows
-│   │   ├── individual/          # Individual user onboarding
-│   │   └── ngo/                 # NGO onboarding
-│   ├── sign-in/                 # Sign-in page
-│   ├── sign-up/                 # Sign-up page
-│   └── layout.tsx               # Root layout
-├── components/                   # Reusable components
-├── lib/                         # Utility functions
-│   └── prisma.ts                # Prisma client instance
-├── prisma/                      # Database schema
-│   └── schema.prisma            # Prisma schema definition
-├── public/                      # Static assets
-├── middleware.ts                # Clerk authentication middleware
-└── tailwind.config.ts           # Tailwind configuration
-```
 
 ## Database Schema
 
@@ -235,10 +212,6 @@ For issues and questions:
 - Open an issue on GitHub
 - Email: support@janvishva.org
 - Documentation: [docs.janvishva.org](https://docs.janvishva.org)
-
-## License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ## Acknowledgments
 
